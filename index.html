@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yenni Paola - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Pantalla Principal -->
+        <div id="mainScreen" class="main-screen">
+            <div class="profile-section">
+                <h1>Yenni Paola</h1>
+                <p class="subtitle">Software Developer | Full Stack Engineer</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>📍 Ubicación</h3>
+                    <p>Durango, México</p>
+                </div>
+                <div class="info-card">
+                    <h3>📧 Email</h3>
+                    <p>yenniespadas@gmail.com</p>
+                </div>
+                <div class="info-card">
+                    <h3>📱 Teléfono</h3>
+                    <p>618 220 5012</p>
+                </div>
+                <div class="info-card">
+                    <h3>🎓 Educación</h3>
+                    <p>Ingeniería en Desarrollo de Software</p>
+                </div>
+                <div class="info-card">
+                    <h3>💼 Experiencia</h3>
+                    <p>Jr. Software Engineer en Ventus Technology</p>
+                </div>
+                <div class="info-card">
+                    <h3>🌟 Promedio</h3>
+                    <p>9.4 - Materia 29/41</p>
+                </div>
+            </div>
+
+            <button class="btn-conoceme" onclick="showMenu()">Conóceme</button>
+        </div>
+
+        <!-- Menú de Opciones -->
+        <div id="menuScreen" class="menu-screen hidden">
+            <h2 class="menu-title">¿Qué te gustaría conocer?</h2>
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="showContent('about')">
+                    <span>👤 Sobre Mí</span>
+                </button>
+                <button class="menu-btn" onclick="showContent('cv-es')">
+                    <span>📄 Currículum en Español</span>
+                </button>
+                <button class="menu-btn" onclick="showContent('cv-en')">
+                    <span>📋 Resume in English</span>
+                </button>
+                <button class="menu-btn" onclick="showContent('projects')">
+                    <span>🚀 Mis Proyectos</span>
+                </button>
+            </div>
+            <div class="nav-buttons" style="justify-content: center;">
+                <button class="icon-btn" onclick="showMain()" title="Volver al inicio">🏠</button>
+            </div>
+        </div>
+
+        <!-- Pantalla de Contenido -->
+        <div id="contentScreen" class="content-screen hidden">
+            <div class="content-header">
+                <h2 id="contentTitle"></h2>
+                <div class="nav-buttons">
+                    <button class="icon-btn" onclick="showMain()" title="Inicio">🏠</button>
+                    <button class="icon-btn" onclick="showMenu()" title="Menú">✕</button>
+                </div>
+            </div>
+            <div id="contentBody"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
